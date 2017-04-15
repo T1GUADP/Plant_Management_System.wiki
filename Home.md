@@ -34,6 +34,9 @@ These were all connected to the Raspberry PI through the ADC board.  The tempera
 
 ## PCB design #
 
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/main%20board%20schematic.jpg" alt="Main Board Schematic">
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/sensor%20board%20schematic.jpg" alt="Sensor Board Schematic">
+
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/bread%20board.jpeg" alt="Bread Board" width="333" height="250">
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/main%20board.jpeg" alt="Main Board" width="333" height="250">
 
