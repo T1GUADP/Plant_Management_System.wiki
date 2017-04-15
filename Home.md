@@ -52,7 +52,7 @@ We calibrated the temperature sensors by taking room temperature and body temper
 ## Incomplete Work #
 We did not manage to implement the third sensor in time, for measuring water content of the soil.  We did not complete this sensor as the team did not have time to programme the third sensor, in addition the sensor we had bought was digital, therefore would be of little use to the functionality of the devise and the specification of the project.  The PCB and programming of the system lends itself to adding this sensor later if required.
 We also planned to have two threads running at the same time, but the ADC had problems handling this and gave us wrong values when both sensors.  The programming is set up to facilitate this in the future, with perhaps a different ADC.  We got around this problem by having a toggle switch which switches between the channels, measuring one of the sensors at a time.
-## Future Work/Potential Improvements #
+## Future Work/Potential Improvements ##
 In the future, to make this device a fully automated garden, outputs would also need to be added.  A lightbulb that can provide enough light for the plants to grow could be switched on if the light levels dropped below an acceptable level.  A heat lamp may also be added, and a delivery method for water.  In this system, the Raspberry PI would be able to take care of the plant itself with no human interaction apart from refilling the water supply.
 In addition, with this method pre-sets of target values for different types of plants could be added. This means that the user does not need to understand what the plant needs in terms of light, water and temperature, but can just select from a list which will provide the programme with the target values.
 
