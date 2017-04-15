@@ -1,5 +1,6 @@
 # Project Overview #
 This project was created for an engineering module at Glasgow University called Real Time Embedded Programming.  The criteria we had to meet for the project were to use a Raspberry PI to measure a physical value, plot it on a screen and allow mouse interaction.  The sample rate had to be at least 100Hz.  As the Raspberry PI does not have dedicated analogue inputs, this required building an Analogue-to-Digital Converter (ADC) board. The application could not be trivial, and was to be completed in groups of three.  One person was given responsibility for the hardware and design of the PCB, one person performed the programming and one person prepared the documentation.  
+
 # Team Members #
 * Daniel Gerlei - Hardware
 * Philip Westphal - Software
@@ -9,24 +10,25 @@ This project was created for an engineering module at Glasgow University called 
 Although one member took responsibility for each task, the work was completed collaboratively.
 # Introduction # 
 The aim of this project was to use a Raspberry PI to measure environmental factors, such as light levels, moisture and temperature.  This would then be recorded and plotted by the Raspberry PI on the user interface.  Our use case for this function was a plant monitoring system.  Mouse interaction would allow the user to set desired levels of light and temperature and monitor its progress towards these targets.
+
 Our other main idea was to measure a bio-signal such as EEG or EMG, but we decided that the garden would be more interesting to implement.
+
 ## Initial Problems #
 The main problem with this idea was that the required sample rate of 100Hz would not be particularly useful in this application.  To get over this problem, we decided to use a moving average, only recording the data once a second.
+
 # Hardware # 
 Analogue-to-Digital Converter
 We used the recommended AD7705 to convert the analogue sensors into digital numbers that the Raspberry PI GPIO (General Purpose Input/Output) pins could recognise.
-## Sensors #
 
+## Sensors #
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/sensor.jpeg" alt="Sensor Board" width="333" height="250">
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/moisture.jpeg" alt="Water Sensor" width="333" height="250">
-
 
 For this project we used three sensors, one for moisture, one for light and one for temperature.
 
 *	Soil moisture sensor - 
 *	Light dependent resistor - 
 *	Thermometer - 
-
 
 These were all connected to the Raspberry PI through the ADC board.  The temperature and light sensors are analogue, but the moisture sensor is digital.  
 
@@ -38,6 +40,7 @@ These were all connected to the Raspberry PI through the ADC board.  The tempera
 The design of the PCB was carried out in EAGLE and the files are available [here](https://github.com/T1GUADP/Plant_Management_System/tree/hardware).  
 
 The design is based 
+
 # Software #
 The programme is written in the C programming language using the Qt creator.  It measures the values from the ADC, and plots them on the screen.
 There are five main files in the program:
@@ -67,13 +70,14 @@ We calibrated the temperature sensors by taking room temperature and body temper
 [![Video of Functions](https://img.youtube.com/vi/O1F-KBJAbUo/0.jpg)](https://www.youtube.com/watch?v=O1F-KBJAbUo)
 
 
-
 ## Undeveloped Functions #
 We did not manage to implement the third sensor in time, for measuring water content of the soil.  We did not complete this sensor as the team did not have time to program the third sensor.  In addition, the sensor we had bought was digital, therefore would be of little use to the functionality of the device and the specification of the project.  The PCB and programming of the system has been designed to allow this sensor to be added later if required.
+
 We also planned to have two threads running at the same time, but the ADC had problems handling this and gave us wrong values when both sensors were operating concurrently.  The programming is set up to facilitate this in the future, with perhaps a different ADC.  We got around this problem by having a toggle switch which switches between the channels, measuring one of the sensors at a time.
 
 ## Future Work
 In the future, to make this device a fully automated garden, outputs would also need to be added.  A lightbulb that can provide enough light for the plants to grow could be switched on if the light levels dropped below an acceptable level.  A heat lamp could also be added, and a delivery method for water.  In this system, the Raspberry PI would be able to take care of the plant itself with no human interaction apart from refilling the water supply.
+
 Pre-sets of target values for different types of plants could also be added. This means that the user would not need to understand what the plant needed in terms of light, water and temperature, but could just select from a list which would provide the program with the appropriate target values.
 
 # Conclusion #
