@@ -25,20 +25,20 @@ The design is based
 The programme is written in the C programming language using the Qt creator.  It measures the values from the ADC, and plots it on the screen.
 There are five main files in the programme:
 1.	Main
-- Sets up the programme by calling the window file, as well as calling the timer to update the graphs
+	- Sets up the programme by calling the window file, as well as calling the timer to update the graphs
 2.	Window
-- Design of the GUI
-- Plots the desired levels for the moisture, temperature and light
-- Chooses the thread to read from at that instance
-- Collects the average from the buffer and draws the graphs, and updates them according to the instructions from main
+	- Design of the GUI
+	- Plots the desired levels for the moisture, temperature and light
+	- Chooses the thread to read from at that instance
+	- Collects the average from the buffer and draws the graphs, and updates them according to the instructions from main
 3.	ADCreader
-- Takes instructions from window on which channel to measure according to which thread is active
+	- Takes instructions from window on which channel to measure according to which thread is active
 4.	Datalogger
-- Collects values from the ADC until the process is terminated
-- In each loop the data logger passes the current value of the ADC to the buffer
+	- Collects values from the ADC until the process is terminated
+	- In each loop the data logger passes the current value of the ADC to the buffer
 5.	Buffer
-- A ring buffer that holds 100 values, which the window function collects and plots
-- Every second the buffer calculates the average which is being held and returns the value to window
+	- A ring buffer that holds 100 values, which the window function collects and plots
+	- Every second the buffer calculates the average which is being held and returns the value to window
 
 ## Features #
 The user interacts with the Graphical User Interface or GUI.  One of the graphs are displayed at a time, with the x-axis representing time, and the y-axis representing the amplitude of the measurement.  All the plots are titled and labelled.  On the top left the toggle button is located to switch between the sensors, and therefore switch between the graphs.  On the bottom underneath the graphs, there are spin boxes which allow you to set target values for each of the variables being measured.  Once a value is selected it plots this on the graph in a red line so you can see the changing light or temperature trying to match the target.
