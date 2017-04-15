@@ -29,6 +29,8 @@ These were all connected to the Raspberry PI through the ADC board.  The tempera
 
 ## PCB design #
 
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/bread%20board.jpeg" alt="Bread Board" width="333" height="250">
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/main%20board.jpeg" alt="Main Board" width="333" height="250">
 
 The design of the PCB was carried out in EAGLE and the files are available here [here](https://github.com/T1GUADP/Plant_Management_System/tree/hardware).  
 
