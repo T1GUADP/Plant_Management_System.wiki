@@ -14,7 +14,9 @@ Analogue-to-Digital Converter
 We used the recommended AD7705 to convert the analogue sensors into digital numbers that the Raspberry PI GPIO (General Purpose Input/Output) pins can recognise.
 ## Sensors #
 
-<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/sensor.jpeg" alt="alt text" width="333" height="250">
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/sensor.jpeg" alt="Sensor Board" width="333" height="250">
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/moisture.jpeg" alt="Water Sensor" width="333" height="250">
+
 
 For this project we used three sensors, one for moisture, one for light and one for temperature.
 
