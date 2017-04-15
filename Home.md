@@ -21,7 +21,7 @@ For this project we used three sensors, one for moisture, one for light and one 
 
 These were all connected to the Raspberry PI through the ADC board.  The temperature and light sensors are analogue, but the moisture sensor is digital.  
 
-## PCB design #  
+## PCB design #
 
 
 The design of the PCB was carried out in EAGLE and the files are available here [LINK].  
