@@ -64,7 +64,7 @@ Also in the GUI are buttons which could be used in future versions of the progra
 ## Testing #
 We calibrated the temperature sensors by taking room temperature and body temperature as known values (25ºC & 37ºC).  Using these values will yield accurate values in the range we need.  We calibrated the light sensor using an arbitrary scale, with saturation of the sensor set to 8, and completely blocking the light to the sensor set to 0. Eventually these would need to be calibrated better, but for this project the team felt this was accurate enough. We tested the sensors by holding the temperature sensor and shading the light from the light dependent resistor.  The values on the screen updated accordingly and quickly. A video of the program functioning can be found here.
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/O1F-KBJAbUo/0.jpg)](https://www.youtube.com/watch?v=O1F-KBJAbUo)
+[![Video of Functions](https://img.youtube.com/vi/O1F-KBJAbUo/0.jpg)](https://www.youtube.com/watch?v=O1F-KBJAbUo)
 
 
 
