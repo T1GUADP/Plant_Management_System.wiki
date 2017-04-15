@@ -4,6 +4,8 @@ This project was created for an engineering module at Glasgow University called 
 * Daniel Gerlei - Hardware
 * Philip Westphal - Software
 * Alison Symon - Documentation
+
+
 Although one member took responsibility for each task, the work was completed collaboratively.
 # Introduction # 
 The aim of this project was to use a Raspberry PI to measure environmental factors, such as light levels, moisture and temperature.  This would then be recorded and plotted by the Raspberry PI on the user interface.  Our use case for this function was a plant monitoring system.  Mouse interaction would allow the user to set desired levels of light and temperature and monitor its progress towards these targets.
