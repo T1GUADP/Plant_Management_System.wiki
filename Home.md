@@ -1,9 +1,10 @@
 # Project Overview #
 This project was created for an engineering module at Glasgow University called Real Time Embedded Programming.  The criteria we had to meet for the project were to use a Raspberry PI to measure a physical value, plot it on a screen and allow mouse interaction.  The sample rate had to be at least 100Hz.  As the Raspberry PI does not have dedicated analogue inputs, this required building an Analogue-to-Digital Converter (ADC) board. The application could not be trivial, and was to be completed in groups of three.  One person was given responsibility for the hardware and design of the PCB, one person performed the programming and one person prepared the documentation.  
 # Team Members #
-* Alison Symon - Documentation
-* Philip Westphal - Software
 * Daniel Gerlei - Hardware
+* Philip Westphal - Software
+* Alison Symon - Documentation
+Although one member took responsibility for each task, the work was completed collaboratively.
 # Introduction # 
 The aim of this project was to use a Raspberry PI to measure environmental factors, such as light levels, moisture and temperature.  This would then be recorded and plotted by the Raspberry PI on the user interface.  Our use case for this function was a plant monitoring system.  Mouse interaction would allow the user to set desired levels of light and temperature and monitor its progress towards these targets.
 Our other main idea was to measure a bio-signal such as EEG or EMG, but we decided that the garden would be more interesting to implement.
