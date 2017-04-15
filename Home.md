@@ -28,7 +28,7 @@ For this project we used three sensors, one for moisture, one for light and one 
 
 *	[Soil Moisture Sensor](http://www.ebay.co.uk/itm/Soil-Moisture-Meter-Testing-Module-Humidity-Sensor-Robot-Car-for-Arduino-F7-/322036123301?_trksid=p2141725.m3641.l6368)
 *	Light dependent resistor - from electronics shop
-*	[Thermometer](http://uk.farnell.com/honeywell/td5a/sensor-temperature/dp/1608193)
+*	[Temperature Sensor](http://uk.farnell.com/honeywell/td5a/sensor-temperature/dp/1608193)
 
 These were all connected to the Raspberry PI through the ADC board.  The temperature and light sensors are analogue, but the moisture sensor is digital.  
 
