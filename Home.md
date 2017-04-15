@@ -65,7 +65,7 @@ We calibrated the temperature sensors by taking room temperature and body temper
 
 
 
-## Incomplete Work #
+## Undeveloped Functions #
 We did not manage to implement the third sensor in time, for measuring water content of the soil.  We did not complete this sensor as the team did not have time to program the third sensor.  In addition, the sensor we had bought was digital, therefore would be of little use to the functionality of the device and the specification of the project.  The PCB and programming of the system has been designed to allow this sensor to be added later if required.
 We also planned to have two threads running at the same time, but the ADC had problems handling this and gave us wrong values when both sensors were operating concurrently.  The programming is set up to facilitate this in the future, with perhaps a different ADC.  We got around this problem by having a toggle switch which switches between the channels, measuring one of the sensors at a time.
 
