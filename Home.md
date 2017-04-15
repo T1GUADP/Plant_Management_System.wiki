@@ -14,6 +14,7 @@ Analogue-to-Digital Converter
 We used the recommended AD7705 to convert the analogue sensors into digital numbers that the Raspberry PI GPIO (General Purpose Input/Output) pins can recognise.
 ## Sensors #
 For this project we used three sensors, one for moisture, one for light and one for temperature.
+
 *	Soil moisture sensor - 
 *	Light dependent resistor - 
 *	Thermometer - 
@@ -24,7 +25,7 @@ These were all connected to the Raspberry PI through the ADC board.  The tempera
 ## PCB design #
 
 
-The design of the PCB was carried out in EAGLE and the files are available here [LINK].  
+The design of the PCB was carried out in EAGLE and the files are available here [here](https://github.com/T1GUADP/Plant_Management_System/tree/hardware).  
 
 The design is based 
 # Software #
