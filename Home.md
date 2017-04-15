@@ -61,7 +61,9 @@ Also in the GUI are buttons which could be used in future versions of the progra
 ## Testing #
 We calibrated the temperature sensors by taking room temperature and body temperature as known values (25ºC & 37ºC).  Using these values will yield accurate values in the range we need.  We calibrated the light sensor using an arbitrary scale, with saturation of the sensor set to 8, and completely blocking the light to the sensor 0. Eventually these would need to be calibrated better, but for this project the team felt this was accurate enough. We tested the sensors by holding the temperature sensor and shading the light from the light dependent resistor.  The values on the screen updated accordingly and quickly. A video of the programme functioning can be found here.
 
-[VIDEO]
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+
+
 
 ## Incomplete Work #
 We did not manage to implement the third sensor in time, for measuring water content of the soil.  We did not complete this sensor as the team did not have time to programme the third sensor, in addition the sensor we had bought was digital, therefore would be of little use to the functionality of the devise and the specification of the project.  The PCB and programming of the system lends itself to adding this sensor later if required.
