@@ -26,9 +26,9 @@ We used the recommended AD7705 to convert the analogue sensors into digital numb
 
 For this project we used three sensors, one for moisture, one for light and one for temperature.
 
-*	Soil moisture sensor - 
-*	Light dependent resistor - 
-*	Thermometer - 
+*	[Soil Moisture Sensor](http://www.ebay.co.uk/itm/Soil-Moisture-Meter-Testing-Module-Humidity-Sensor-Robot-Car-for-Arduino-F7-/322036123301?_trksid=p2141725.m3641.l6368)
+*	Light dependent resistor - from electronics shop
+*	[Thermometer](http://uk.farnell.com/honeywell/td5a/sensor-temperature/dp/1608193)
 
 These were all connected to the Raspberry PI through the ADC board.  The temperature and light sensors are analogue, but the moisture sensor is digital.  
 
@@ -37,12 +37,14 @@ These were all connected to the Raspberry PI through the ADC board.  The tempera
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/main%20board%20schematic.jpg" alt="Main Board Schematic">
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/sensor%20board%20schematic.jpg" alt="Sensor Board Schematic">
 
+The design of the PCB was carried out in EAGLE and the files are available [here](https://github.com/T1GUADP/Plant_Management_System/tree/hardware).  
+
+The design is based on the example design, with changes to match our project.  The circuit was built on a breadboard for testing initially.  Both boards were then printed at Glasgow University Electronics Engineering Shop.  The main board is doubled sided, but the sensor board is just single sided.
+
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/bread%20board.jpeg" alt="Bread Board" width="333" height="250">
 <img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/main%20board.jpeg" alt="Main Board" width="333" height="250">
 
-The design of the PCB was carried out in EAGLE and the files are available [here](https://github.com/T1GUADP/Plant_Management_System/tree/hardware).  
-
-The design is based 
+ 
 
 # Software #
 The programme is written in the C programming language using the Qt creator.  It measures the values from the ADC, and plots them on the screen.
