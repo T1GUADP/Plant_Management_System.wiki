@@ -17,7 +17,10 @@ For this project we used three sensors, one for moisture, one for light and one 
 *	Soil moisture sensor - 
 *	Light dependent resistor - 
 *	Thermometer - 
-These were all connected to the Raspberry PI through the ADC board.  The temperature and light sensors are analogue, but the moisture sensor is digital.
+
+
+These were all connected to the Raspberry PI through the ADC board.  The temperature and light sensors are analogue, but the moisture sensor is digital.  
+
 ## PCB design #
 The design of the PCB was carried out in EAGLE and the files are available here [LINK].
 The design is based 
