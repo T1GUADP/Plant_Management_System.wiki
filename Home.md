@@ -1,44 +1,44 @@
-Project Overview
+# Project Overview #
 This project was created for an engineering module at Glasgow University called Real Time Embedded Programming.  The criteria we had to meet for the project was to use a Raspberry PI to measure a physical value, plot it on a screen and allow mouse interaction.  The sample rate had to be at least 100Hz.  As the Raspberry PI does not have dedicated analogue inputs, this requires building an Analogue-to-Digital Converter (ADC) board. The application could not be trivial, and was to be completed in groups of three.  One person should be responsible for the hardware and design of the PCB, one for the programming and one for the documentation.  
-Team Members 
+# Team Members #
 •	Alison Symon - Documentation
 •	Philip Westphal - Software
 •	Daniel Gerlei - Hardware
-Introduction
+# Introduction # 
 The aim of this project was to use a Raspberry PI to measure environmental factors, such as light levels, moisture and temperature.  This would then be recorded and plotted by the Raspberry PI on the user interface.  Our use case for this function was a plant monitoring system.  Mouse interaction would allow the user to set desired levels of light and temperature and monitor its progress towards them.
 Our other main idea was to measure a biosignal such as EEG or EMG, but we decided that the garden would be more interesting to implement.
-Initial Problems
+## Initial Problems #
 The main problem with this idea is that the required sample rate of 100Hz would not be particularly useful in this application.  To get over this problem, we decided to use a moving average, only recording the data once a second.
-Hardware
+# Hardware # 
 Analogue-to-Digital Converter
 We used the recommended AD7705 to convert the analogue sensors into digital numbers that the Raspberry PI GPIO (General Purpose Input/Output) pins can recognise.
-Sensors
+## Sensors #
 For this project we used three sensors, one for moisture, one for light and one for temperature.
 •	Soil moisture sensor - 
 •	Light dependent resistor - 
 •	Thermometer - 
 These were all connected to the Raspberry PI through the ADC board.  The temperature and light sensors are analogue, but the moisture sensor is digital.
-PCB design
+## PCB design #
 The design of the PCB was carried out in EAGLE and the files are available here [LINK].
 The design is based 
-Software
+# Software #
 The programme is written in the C programming language using the Qt creator.  It measures the values from the ADC, and plots it on the screen.
 There are five main files in the programme:
 1.	Main
-Ñ	Sets up the programme by calling the window file, as well as calling the timer to update the graphs
+- Sets up the programme by calling the window file, as well as calling the timer to update the graphs
 2.	Window
-Ñ	Design of the GUI
-Ñ	Plots the desired levels for the moisture, temperature and light
-Ñ	Chooses the thread to read from at that instance
-Ñ	Collects the average from the buffer and draws the graphs, and updates them according to the instructions from main
+- Design of the GUI
+- Plots the desired levels for the moisture, temperature and light
+- Chooses the thread to read from at that instance
+- Collects the average from the buffer and draws the graphs, and updates them according to the instructions from main
 3.	ADCreader
-Ñ	Takes instructions from window on which channel to measure according to which thread is active
+- Takes instructions from window on which channel to measure according to which thread is active
 4.	Datalogger
-Ñ	Collects values from the ADC until the process is terminated
-Ñ	In each loop the data logger passes the current value of the ADC to the buffer
+- Collects values from the ADC until the process is terminated
+- In each loop the data logger passes the current value of the ADC to the buffer
 5.	Buffer
-Ñ	A ring buffer that holds 100 values, which the window function collects and plots
-Ñ	Every second the buffer calculates the average which is being held and returns the value to window
+- A ring buffer that holds 100 values, which the window function collects and plots
+- Every second the buffer calculates the average which is being held and returns the value to window
 
 Features
 The user interacts with the Graphical User Interface or GUI.  One of the graphs are displayed at a time, with the x-axis representing time, and the y-axis representing the amplitude of the measurement.  All the plots are titled and labelled.  On the top left the toggle button is located to switch between the sensors, and therefore switch between the graphs.  On the bottom underneath the graphs, there are spin boxes which allow you to set target values for each of the variables being measured.  Once a value is selected it plots this on the graph in a red line so you can see the changing light or temperature trying to match the target.
