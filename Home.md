@@ -13,6 +13,9 @@ The main problem with this idea is that the required sample rate of 100Hz would 
 Analogue-to-Digital Converter
 We used the recommended AD7705 to convert the analogue sensors into digital numbers that the Raspberry PI GPIO (General Purpose Input/Output) pins can recognise.
 ## Sensors #
+
+![Sensor Board](file:///Users/alisonsymon/Downloads/sensor.jpeg)
+
 For this project we used three sensors, one for moisture, one for light and one for temperature.
 
 *	Soil moisture sensor - 
