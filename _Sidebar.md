@@ -7,16 +7,16 @@
 [Introduction](https://github.com/T1GUADP/Plant_Management_System/wiki#introduction)
 
 
-	[Initial Problems](https://github.com/T1GUADP/Plant_Management_System/wiki#initial-problems)
+  [Initial Problems](https://github.com/T1GUADP/Plant_Management_System/wiki#initial-problems)
 
 
 [Hardware](https://github.com/T1GUADP/Plant_Management_System/wiki#hardware)
 
 
-	[Sensors](https://github.com/T1GUADP/Plant_Management_System/wiki#sensors)
+  [Sensors](https://github.com/T1GUADP/Plant_Management_System/wiki#sensors)
 
 
-	[PCB Design](https://github.com/T1GUADP/Plant_Management_System/wiki#pcb-design)
+  [PCB Design](https://github.com/T1GUADP/Plant_Management_System/wiki#pcb-design)
 
 
 [Software](https://github.com/T1GUADP/Plant_Management_System/wiki#software)
