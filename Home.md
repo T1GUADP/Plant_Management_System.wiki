@@ -48,6 +48,9 @@ The design is based on the example design, with changes to match our project.  T
 
 # Software #
 The programme is written in the C programming language using the Qt creator.  It measures the values from the ADC, and plots them on the screen.
+
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/block%20diagram.jpeg" alt="Block Diagram">
+
 There are five main files in the program:
 1.	Main
 	- Sets up the program by calling the window file, as well as calling the timer to update the graphs
@@ -64,8 +67,9 @@ There are five main files in the program:
 5.	Buffer
 	- A ring buffer that holds 100 values, which the Window function collects and plots
 	- Every second the buffer calculates the average which is being held and returns the value to window
-
 ## Features #
+<img src="https://github.com/T1GUADP/Plant_Management_System/blob/hardware/temp%20plot2.jpeg" alt="Block Diagram">
+
 The user interacts with the Graphical User Interface or GUI.  Just one of the graphs is displayed at a time, with the x-axis representing time, and the y-axis representing the amplitude of the measurement.  All the plots are titled and labelled.  A toggle button is located at the top left corner to switch between the sensors, and therefore switch between the graphs.  Below the graphs, there are spin boxes which allow you to set target values for each of the variables being measured.  Once a value is selected, it plots this on the graph using a red line so you can see the actual light or temperature values changing to try to match the target.
 Also in the GUI are buttons which could be used in future versions of the program.  These would manually control the outputs if you wanted to release some water, turn on the light or increase the temperature, overriding the program.
 
